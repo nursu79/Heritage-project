@@ -1,0 +1,39 @@
+# Secrets & Environment variables
+.env
+.env.*
+!.env.example
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache & build
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+dist/
+*.egg-info/
+
+# System & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# External sub-repositories
+lemo-opuscar/
+
+# Pipeline temporary render caches & intermediates
+outputs/.cache/
+outputs/temp/
+outputs/clips/*_raw.mp4
+
+# Unused alternative music takes (keeping selected candidate_1.wav)
+outputs/music/candidate_2.wav
+outputs/music/candidate_3.wav
